@@ -1,26 +1,41 @@
 {
   "name": "imgui",
-  "version": "1.92.7.1",
+  "version": "1.93.0.0",
   "schemaVersion": 2,
   "kind": "StaticLib",
   "description": "Bloat-free immediate-mode GUI (docking branch, core + selectable platform/renderer backends)",
   "options": {
     "docking": {
       "default": true,
-      "allowed": [true]
+      "allowed": [
+        true
+      ]
     },
     "platform": {
       "default": "none",
-      "allowed": ["glfw", "win32", "none"]
+      "allowed": [
+        "glfw",
+        "win32",
+        "none"
+      ]
     },
     "renderer": {
       "default": "directx12",
-      "allowed": ["directx12", "directx11", "opengl", "vulkan", "none"]
+      "allowed": [
+        "directx12",
+        "directx11",
+        "opengl",
+        "vulkan",
+        "none"
+      ]
     }
   },
   "dependencies": {},
   "buildDependencies": {
-    "glfw3": { "version": "^3.3.0.0", "whenOption": "platform=glfw" }
+    "glfw3": {
+      "version": "^3.3.0.0",
+      "whenOption": "platform=glfw"
+    }
   },
   "build": {
     "system": "cmake",
