@@ -1,6 +1,6 @@
 {
   "name": "imgui",
-  "version": "1.93.0.0",
+  "version": "1.93.1.0",
   "schemaVersion": 2,
   "kind": "StaticLib",
   "description": "Bloat-free immediate-mode GUI (docking branch, core + selectable platform/renderer backends)",
